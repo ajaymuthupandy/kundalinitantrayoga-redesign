@@ -1,0 +1,18 @@
+{
+  "site": "kundalinitantrayoga",
+  "originalUrl": "https://www.kundalinitantrayoga.org",
+  "originalDomain": "kundalinitantrayoga.org",
+  "siteType": "single-page",
+  "industry": "yoga-school",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "Marcellus", "allowed": ["Marcellus"], "maxFamilies": 1 },
+  "colours": { "brand": ["#be2a36", "#1c1717"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": { "maxSideMarginPx": 64, "maxSectionPaddingPx": 96, "maxFooterVh": 0.4, "footerFitsWithLastSection": true, "sectionsFitOneScreen": "single-page", "exemptSelectors": [] },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": true, "allowCursorEffects": true, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": { "primary": "#13 Contemporary Editorial", "supporting": ["#59 Kinetic Typography", "#77 Particle-Based UI"], "layout": ["#66 One-Page Scrolling Design", "#63 Split-Screen Layout"], "interaction": ["#72 Scroll-Triggered Animation Design", "photo trail", "3D tilt + flip cards"] },
+  "notes": ["2026-12-10: the user asked for the Classes deck to move through every slide on scroll, then continue to the next section, so #classes is pinned on desktop only (pinSpacing true).", "allowCursorEffects=true only for the user-requested photo trail in #gathering (clipped by its section). No custom cursor or magnetic buttons."]
+}
